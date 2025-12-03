@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lens Stories by Priya – Photography Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f3f7fa; color: #22223b;}
+    header { background: #9f7aea; color: #fff; padding: 2em 0; text-align: center; }
+    nav { background: #5a189a; text-align: center;}
+    nav a {
+      color: #fff; padding: 1em 2em; display: inline-block; text-decoration: none; font-weight: bold;
+    }
+    nav a:hover { background: #7c2bc6; }
+    .container { max-width: 950px; margin: 2em auto; background: #fff; padding: 2em; border-radius: 13px; box-shadow: 0 0 20px #b3aee8;}
+    section { margin-bottom: 2.6em; }
+    h2 { color: #5a189a; margin-bottom: 0.5em; }
+    .gallery-section { margin-bottom: 1.7em;}
+    .gallery-title { font-size: 1.25em; color: #6d28d9; margin-bottom: 0.7em;}
+    .gallery { display: flex; flex-wrap: wrap; gap: 1.1em;}
+    .gallery img {
+      border-radius: 8px; width: 190px; height: 120px; object-fit: cover;
+      box-shadow: 0 1px 8px #d1c4e9; background: #f9f9fc;
+      border: 2px solid #fff;
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.08);
+      border: 2px solid #6d28d9;
+    }
+    .booking-form label { display:block; margin-bottom: 0.3em;}
+    .booking-form input, .booking-form select {
+      width: 98%; padding: 0.55em; border-radius: 6px; border: 1px solid #bdb4df; margin-bottom: 1em;
+    }
+    .booking-form button {
+      background: #9f7aea; color: #fff; border: none; padding: 0.7em 2em;
+      font-size: 1em; border-radius: 6px; cursor: pointer; font-weight: bold;
+    }
+    .booking-form button:hover { background: #5a189a; }
+    .caption { color: #333; font-size: 0.96em; margin-top: 0.2em; }
+    footer { background: #9f7aea; color: #fff; text-align: center; padding: 1.2em 0; margin-top: 2.5em;}
+    @media (max-width: 700px) {
+      .container { padding: 1em;}
+      .gallery {flex-direction: column; gap: 1em;}
+      .gallery img { width: 100%;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lens Stories by Priya</h1>
+    <p>Capturing Life's Moments • Professional Photography Portfolio</p>
+  </header>
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#booking">Book Session</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <!-- Photography Categories -->
+    <section id="categories">
+      <h2>Photography Categories</h2>
+      
+      <div class="gallery-section">
+        <div class="gallery-title">Portraits</div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Portrait 1">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Portrait 2">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=400&q=80" alt="Portrait 3">
+        </div>
+      </div>
+      
+      <div class="gallery-section">
+        <div class="gallery-title">Landscapes</div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Landscape 1">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=400&q=80" alt="Landscape 2">
+          <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Landscape 3">
+        </div>
+      </div>
+
+      <div class="gallery-section">
+        <div class="gallery-title">Weddings</div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Wedding 1">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=400&q=80" alt="Wedding 2">
+        </div>
+      </div>
+      
+      <div class="gallery-section">
+        <div class="gallery-title">Nature & Wildlife</div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=400&q=80" alt="Wildlife 1">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80" alt="Wildlife 2">
+        </div>
+      </div>
+    </section>
+    <!-- Booking Option -->
+    <section id="booking">
+      <h2>Book a Photography Session</h2>
+      <form class="booking-form" onsubmit="alert('Thank you for booking. Priya will contact you soon!'); return false;">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <label for="session-type">Session Type:</label>
+        <select id="session-type" required>
+          <option value="">--Select--</option>
+          <option>Portrait</option>
+          <option>Wedding</option>
+          <option>Landscape</option>
+          <option>Nature & Wildlife</option>
+          <option>Other</option>
+        </select>
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" required>
+        <button type="submit">Book Session</button>
+      </form>
+    </section>
+    <!-- Contact Info -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:priyanshu.photography@email.com">priya.photography@email.com</a></p>
+      <p>Instagram: <a href="#">@lensstoriesbypriyanshu</a></p>
+      <p>Phone: +91-6543287654</p>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Lens Stories by priyanshu. All rights reserved.
+  </footer>
+</body>
+</html>
